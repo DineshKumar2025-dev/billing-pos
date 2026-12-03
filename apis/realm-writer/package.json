@@ -1,0 +1,8 @@
+{
+  "name": "billing-realm-writer",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "realm": "12.9.0"
+  }
+}

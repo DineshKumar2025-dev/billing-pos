@@ -1,0 +1,148 @@
+{
+  "staff": [
+    {"name": "Meena", "role": "Server", "shift": "Lunch", "phone": "9800000001", "status": "Present", "hours": "7.5", "salary": 18000, "loss": 0},
+    {"name": "Arun", "role": "Cashier", "shift": "Dinner", "phone": "9800000002", "status": "Present", "hours": "8.0", "salary": 20000, "loss": 0},
+    {"name": "Kavya", "role": "Chef", "shift": "Lunch", "phone": "9800000003", "status": "Leave", "hours": "0", "salary": 22000, "loss": 700},
+    {"name": "Rafi", "role": "Helper", "shift": "Dinner", "phone": "9800000004", "status": "Permission", "hours": "4.0", "salary": 14000, "loss": 200}
+  ],
+  "expenses": [
+    {"note": "Electricity bill", "category": "Utilities", "amount": 4800, "when": "month"},
+    {"note": "Shop rent", "category": "Rent", "amount": 45000, "when": "month"},
+    {"note": "Packing covers", "category": "Packing", "amount": 650, "when": "today"},
+    {"note": "Staff advance", "category": "Salary", "amount": 3200, "when": "today"}
+  ],
+  "purchases": [
+    {"id": "INV-778", "supplier": "Metro Dairy", "category": "Dairy", "amount": 12400, "status": "Received"},
+    {"id": "INV-777", "supplier": "Fresh Farms", "category": "Groceries", "amount": 8200, "status": "Received"},
+    {"id": "INV-776", "supplier": "City Beverages", "category": "Drinks", "amount": 5600, "status": "Pending"}
+  ],
+  "refunds": [
+    {"id": "ORD-1070", "method": "UPI", "amount": "₹120", "reason": "Wrong item", "customer": "Suresh"},
+    {"id": "ORD-1062", "method": "Cash", "amount": "₹80", "reason": "Cancelled item", "customer": "Walk-in"},
+    {"id": "ORD-1055", "method": "Card", "amount": "₹250", "reason": "Quality issue", "customer": "Anita"}
+  ],
+  "shifts": [
+    {"title": "cashier01", "detail": "Open · opening cash ₹5,000"},
+    {"title": "manager", "detail": "Closed · opening cash ₹2,000"},
+    {"title": "staff02", "detail": "Open · opening cash ₹1,500"}
+  ],
+  "day-closing": [
+    {"title": "2026-11-12", "detail": "Sales ₹98,400 · refunds ₹800 · cash ₹22,100"},
+    {"title": "2026-11-11", "detail": "Sales ₹1,02,200 · refunds ₹0 · cash ₹24,500"},
+    {"title": "2026-11-10", "detail": "Sales ₹87,650 · refunds ₹350 · cash ₹19,800"}
+  ],
+  "reports": [
+    {"name": "Chicken Biryani", "qty": "120"},
+    {"name": "Butter Chicken", "qty": "96"},
+    {"name": "Masala Dosa", "qty": "88"}
+  ],
+  "reports-summary": [
+    {"label": "Sales", "value": "₹4.2L"},
+    {"label": "Orders", "value": "310"},
+    {"label": "Items", "value": "892"},
+    {"label": "Avg Order", "value": "₹1,355"}
+  ],
+  "loyalty": [
+    {
+      "needed": "10",
+      "reward": "Vanilla Scoop",
+      "saved": "10 paid visits earn a Vanilla Scoop.",
+      "guests": [
+        {"title": "Anita Sharma", "visits": 10},
+        {"title": "Karthik", "visits": 3},
+        {"title": "Suresh", "visits": 12}
+      ]
+    }
+  ],
+  "dashboard-orders": [
+    {"id": "ORD-1042", "type": "Dine-In", "table": "T-05", "amount": "₹890", "status": "Open"},
+    {"id": "ORD-1041", "type": "Pick-Up", "table": "-", "amount": "₹420", "status": "Paid"},
+    {"id": "ORD-1040", "type": "Delivery", "table": "-", "amount": "₹1,150", "status": "Paid"}
+  ],
+  "dashboard-stock": [
+    {"name": "Paneer", "stock": "2 kg"},
+    {"name": "Butter", "stock": "1.5 kg"},
+    {"name": "Cola cans", "stock": "8 pcs"}
+  ],
+  "dashboard-summary": [
+    {"label": "Total Sales", "value": "₹2,45,800"},
+    {"label": "Total Orders", "value": "186"},
+    {"label": "Total Bills", "value": "174"},
+    {"label": "Avg. Order Value", "value": "₹1,320"}
+  ],
+  "dashboard-glance": [
+    {"label": "Open Tables", "value": "6"},
+    {"label": "Kitchen KOTs", "value": "3"},
+    {"label": "Staff In", "value": "8/12"},
+    {"label": "Low Stock", "value": "3"}
+  ],
+  "home-stats": [
+    {"label": "Today's sales", "value": "₹24,580", "hint": "+12% vs yesterday"},
+    {"label": "Bills created", "value": "36", "hint": "8 pending"},
+    {"label": "Items sold", "value": "142", "hint": "Top: Instant coffee"},
+    {"label": "Active customers", "value": "19", "hint": "3 walk-ins"}
+  ],
+  "home-bills": [
+    {"id": "INV-1042", "customer": "Cafe Corner", "amount": "₹1,240", "status": "Paid"},
+    {"id": "INV-1041", "customer": "Daily Mart", "amount": "₹860", "status": "Pending"},
+    {"id": "INV-1040", "customer": "Walk-in customer", "amount": "₹320", "status": "Paid"},
+    {"id": "INV-1039", "customer": "Green Basket", "amount": "₹2,150", "status": "Paid"}
+  ],
+  "orders": [
+    {"id": "KS-1036", "type": "Dine-In", "table": "L1 T2", "customer": "—", "orderedAt": "06 Nov 2026, 10:13 PM", "kot": "—", "payment": "—", "kitchen": "—", "total": "₹0.00", "totalValue": 0, "status": "Open", "items": []},
+    {"id": "KS-1035", "type": "Pick-Up", "table": "—", "customer": "—", "orderedAt": "06 Nov 2026, 10:05 PM", "kot": "—", "payment": "—", "kitchen": "—", "total": "₹0.00", "totalValue": 0, "status": "Open", "items": []},
+    {"id": "KS-1032", "type": "Zomato", "table": "—", "customer": "—", "orderedAt": "06 Nov 2026, 10:05 PM", "kot": "—", "payment": "—", "kitchen": "—", "total": "₹0.00", "totalValue": 0, "status": "Open", "items": []},
+    {"id": "KS-1031", "type": "Swiggy", "table": "—", "customer": "—", "orderedAt": "06 Nov 2026, 10:05 PM", "kot": "—", "payment": "—", "kitchen": "—", "total": "₹0.00", "totalValue": 0, "status": "Open", "items": []},
+    {"id": "KS-1028", "type": "Dine-In", "table": "L1 T2", "customer": "koti", "orderedAt": "06 Nov 2026, 09:35 PM", "kot": "—", "payment": "UPI · 06 Nov 2026, 09:39 PM", "kitchen": "—", "total": "₹84.00", "totalValue": 84, "status": "Completed", "items": [{"name": "Chocolate Scoop", "qty": 1, "price": 42}, {"name": "Vanilla Scoop", "qty": 1, "price": 42}]},
+    {"id": "KS-1027", "type": "Dine-In", "table": "L1 T2", "customer": "demo", "orderedAt": "06 Nov 2026, 08:30 PM", "kot": "—", "payment": "Card · 06 Nov 2026, 08:30 PM", "kitchen": "—", "total": "₹84.00", "totalValue": 84, "status": "Completed", "items": [{"name": "Vanilla Scoop", "qty": 1, "price": 80}]},
+    {"id": "KS-1026", "type": "Dine-In", "table": "L3 T3", "customer": "yeshuuuu", "orderedAt": "06 Nov 2026, 08:27 PM", "kot": "—", "payment": "UPI · 06 Nov 2026, 08:28 PM", "kitchen": "—", "total": "₹84.00", "totalValue": 84, "status": "Completed", "items": [{"name": "Vanilla Scoop", "qty": 1, "price": 80}]}
+  ],
+  "payments": [
+    {"id": "KS-1028", "customer": "koti", "phone": "1515161516", "table": "L1 T2", "mode": "UPI", "paidAt": "06 Nov 2026, 09:39 PM", "amount": "₹84.00", "amountValue": 84, "status": "Paid", "items": [{"name": "Vanilla Scoop", "qty": 1, "price": 80}], "subtotal": 80, "discount": 0, "gst": 4},
+    {"id": "KS-1027", "customer": "demo", "phone": "2323322323", "table": "L1 T2", "mode": "Card", "paidAt": "06 Nov 2026, 08:30 PM", "amount": "₹84.00", "amountValue": 84, "status": "Paid", "items": [{"name": "Vanilla Scoop", "qty": 1, "price": 80}], "subtotal": 80, "discount": 0, "gst": 4},
+    {"id": "KS-1026", "customer": "yeshuuuu", "phone": "6281351235", "table": "L1 T1", "mode": "UPI", "paidAt": "06 Nov 2026, 08:30 PM", "amount": "₹304.50", "amountValue": 304.5, "status": "Paid", "items": [{"name": "Family Pack", "qty": 1, "price": 290}], "subtotal": 290, "discount": 0, "gst": 14.5},
+    {"id": "KS-1025", "customer": "yeswanth", "phone": "6281351235", "table": "L3 T3", "mode": "UPI", "paidAt": "06 Nov 2026, 08:28 PM", "amount": "₹84.00", "amountValue": 84, "status": "Paid", "items": [{"name": "Vanilla Scoop", "qty": 1, "price": 80}], "subtotal": 80, "discount": 0, "gst": 4},
+    {"id": "KS-1024", "customer": "yeswanth", "phone": "7036253787", "table": "L1 T4", "mode": "UPI", "paidAt": "05 Nov 2026, 05:49 PM", "amount": "₹84.00", "amountValue": 84, "status": "Paid", "items": [{"name": "Chocolate Scoop", "qty": 1, "price": 80}], "subtotal": 80, "discount": 0, "gst": 4},
+    {"id": "KS-1019", "customer": "yeswanth", "phone": "7036253787", "table": "L1 T4", "mode": "UPI", "paidAt": "05 Nov 2026, 04:32 PM", "amount": "₹273.00", "amountValue": 273, "status": "Paid", "items": [{"name": "Mango Scoop", "qty": 3, "price": 90}], "subtotal": 260, "discount": 0, "gst": 13},
+    {"id": "KS-1018", "customer": "yeshuuuu", "phone": "6281351235", "table": "L1 T6", "mode": "UPI", "paidAt": "04 Nov 2026, 07:20 PM", "amount": "₹84.00", "amountValue": 84, "status": "Paid", "items": [{"name": "Small Scoop", "qty": 1, "price": 80}], "subtotal": 80, "discount": 0, "gst": 4},
+    {"id": "KS-1029", "customer": "yeswanth", "phone": "7036253787", "table": "L1 T8", "mode": "UPI", "paidAt": "02 Nov 2026, 06:41 PM", "amount": "₹525.00", "amountValue": 525, "status": "Refunded", "items": [{"name": "Family Pack", "qty": 1, "price": 500}], "subtotal": 500, "discount": 0, "gst": 25}
+  ],
+  "bill-categories": [
+    {"name": "Offers", "count": 8},
+    {"name": "Cold Coffee", "count": 12},
+    {"name": "Hot Coffee", "count": 10},
+    {"name": "Ice Creams", "count": 16},
+    {"name": "Iced Coffee", "count": 6},
+    {"name": "Sundaes", "count": 9},
+    {"name": "Ice Cream Cakes", "count": 6},
+    {"name": "Waffles", "count": 6},
+    {"name": "Milk Shakes", "count": 8},
+    {"name": "Thickshakes", "count": 6},
+    {"name": "Beverages", "count": 10},
+    {"name": "Snacks", "count": 14},
+    {"name": "Combos", "count": 8}
+  ],
+  "bill-products": [
+    {"id": "p1", "name": "Chocolate Scoop", "code": "ICE-01", "price": 80, "category": "Ice Creams", "stock": "Low stock: 5", "tone": "low", "image": "http://127.0.0.1:8000/inventory-images/chocolate-scoop.jpg"},
+    {"id": "p2", "name": "Family Pack", "code": "ICE-02", "price": 320, "category": "Ice Creams", "stock": "Out of stock", "tone": "out", "image": "http://127.0.0.1:8000/inventory-images/family-pack.jpg"},
+    {"id": "p3", "name": "Ice Cream Cone", "code": "ICE-08", "price": 60, "category": "Ice Creams", "stock": "Out of stock", "tone": "out", "image": "http://127.0.0.1:8000/inventory-images/medium-scoop.jpg"},
+    {"id": "p4", "name": "Large Scoop", "code": "ICE-03", "price": 120, "category": "Ice Creams", "stock": "25 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/large-scoop.jpg"},
+    {"id": "p5", "name": "Mango Scoop", "code": "ICE-04", "price": 90, "category": "Ice Creams", "stock": "25 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/mango-scoop.jpg"},
+    {"id": "p6", "name": "Rose Cone", "code": "ICE-09", "price": 70, "category": "Ice Creams", "stock": "Out of stock", "tone": "out", "image": "http://127.0.0.1:8000/inventory-images/small-scoop.jpg"},
+    {"id": "p7", "name": "Medium Scoop", "code": "ICE-05", "price": 100, "category": "Ice Creams", "stock": "Out of stock", "tone": "out", "image": "http://127.0.0.1:8000/inventory-images/medium-scoop.jpg"},
+    {"id": "p8", "name": "Small Scoop", "code": "ICE-06", "price": 60, "category": "Ice Creams", "stock": "24 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/small-scoop.jpg"},
+    {"id": "p9", "name": "Cold Coffee", "code": "COF-01", "price": 70, "category": "Cold Coffee", "stock": "28 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/cold-coffee.jpg"},
+    {"id": "p10", "name": "Hot Coffee", "code": "COF-02", "price": 50, "category": "Hot Coffee", "stock": "20 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/cold-coffee.jpg"},
+    {"id": "p11", "name": "Iced Coffee", "code": "COF-03", "price": 80, "category": "Iced Coffee", "stock": "12 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/cold-coffee.jpg"},
+    {"id": "p12", "name": "Belgian Waffle", "code": "WFL-01", "price": 120, "category": "Waffles", "stock": "18 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/belgian-waffle.jpg"},
+    {"id": "p13", "name": "Choco W", "code": "WFL-02", "price": 140, "category": "Waffles", "stock": "50 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/choco-waffle.jpg"},
+    {"id": "p14", "name": "choco", "code": "THK-01", "price": 110, "category": "Thickshakes", "stock": "10 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/choco-shake.jpg"},
+    {"id": "p15", "name": "Vanilla Shake", "code": "MLK-01", "price": 100, "category": "Milk Shakes", "stock": "8 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/vanilla-scoop.jpg"},
+    {"id": "p16", "name": "Combo Scoop", "code": "CMB-01", "price": 180, "category": "Combos", "stock": "6 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/family-pack.jpg"},
+    {"id": "p17", "name": "Snack Cone", "code": "SNK-01", "price": 40, "category": "Snacks", "stock": "14 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/ice-pop.jpg"},
+    {"id": "p18", "name": "Sundae", "code": "SUN-01", "price": 150, "category": "Sundaes", "stock": "9 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/chocolate-scoop.jpg"},
+    {"id": "p19", "name": "Ice Cream Cake", "code": "CKE-01", "price": 450, "category": "Ice Cream Cakes", "stock": "Out of stock", "tone": "out", "image": "http://127.0.0.1:8000/inventory-images/family-pack.jpg"},
+    {"id": "p20", "name": "Offer Scoop", "code": "OFR-01", "price": 49, "category": "Offers", "stock": "8 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/mango-scoop.jpg"},
+    {"id": "p21", "name": "Lime Soda", "code": "BEV-01", "price": 40, "category": "Beverages", "stock": "10 in stock", "tone": "ok", "image": "http://127.0.0.1:8000/inventory-images/cold-coffee.jpg"}
+  ]
+}

@@ -1,0 +1,61 @@
+export const SCREEN_NAMES = [
+  'Dashboard',
+  'Billing',
+  'Orders',
+  'Tables',
+  'Kitchen',
+  'Payments',
+  'Inventory',
+  'Purchases',
+  'Expenses',
+  'Reports',
+  'Shifts',
+  'DayClosing',
+  // 'Staff',
+  'Employees',
+  'Loyalty',
+  'Refunds',
+  'Settings',
+] as const;
+
+export type ScreenName = (typeof SCREEN_NAMES)[number];
+
+export const MODULE_LABELS: Record<ScreenName, string> = {
+  Dashboard: 'Dashboard',
+  Billing: 'Billing',
+  Orders: 'Orders',
+  Tables: 'Tables',
+  Kitchen: 'KOT',
+  Payments: 'Payments',
+  Inventory: 'Inventory',
+  Purchases: 'Purchases',
+  Expenses: 'Expenses',
+  Reports: 'Reports',
+  Shifts: 'Shifts',
+  DayClosing: 'Day Closing',
+  // Staff: 'Time & Attendance',
+  Employees: 'Employee Management',
+  Loyalty: 'Loyalty',
+  Refunds: 'Refunds',
+  Settings: 'Settings',
+};
+
+/** Modules shown in the sidebar (Billing/Tables/Kitchen opened from top bar). */
+export const SIDEBAR_SCREENS: ScreenName[] = [
+  'Dashboard',
+  'Orders',
+  'Tables',
+  'Kitchen',
+  'Payments',
+  'Inventory',
+  'Purchases',
+  'Expenses',
+  'Reports',
+  'Shifts',
+  'DayClosing',
+  // 'Staff',
+  'Employees',
+  'Loyalty',
+  'Refunds',
+  'Settings',
+];
